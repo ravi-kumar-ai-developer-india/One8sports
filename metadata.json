@@ -1,0 +1,6 @@
+{
+  "name": "One8Sports",
+  "description": "India's premium grassroots sports platform covering any sport with live scores, ground bookings, tournament organizers, and AIT (AI Identifier Talent) ratings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

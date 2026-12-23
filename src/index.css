@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-bg: #111214;
+  --color-brand-niche: #1A1A1C;
+  --color-brand-card: #232326;
+  --color-brand-green-start: #0F6A2A;
+  --color-brand-green-end: #12411E;
+  --color-brand-primary: #2563EB;
+  --color-brand-primary-dark: #1D4ED8;
+  --color-brand-border: #2A2A2E;
+  
+  --color-state-live: #DC2626;
+  --color-state-live-dark: #991B1B;
+  --color-state-upcoming: #2563EB;
+  --color-state-upcoming-dark: #1D4ED8;
+  --color-state-completed: #16A34A;
+  --color-state-completed-dark: #15803D;
+  
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #EDEDED;
+  --color-text-muted: #9A9A9E;
+}
+
+*, ::before, ::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Custom global styles to maintain a premium dark-mode feeling */
+body {
+  background-color: #111214;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111214;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2E;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
